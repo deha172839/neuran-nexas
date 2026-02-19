@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,body,#root{
+  height:100%;
+  width:100%;
+  font-family: Inter, sans-serif;
+}
+
+/* ===== ULTRA AI BACKGROUND ===== */
+
+body{
+  background:
+    radial-gradient(circle at 10% 10%, #0ea5e9 0%, transparent 30%),
+    radial-gradient(circle at 90% 80%, #8b5cf6 0%, transparent 30%),
+    radial-gradient(circle at 50% 50%, #020617 0%, #000000 80%);
+  color:white;
+}
+
+/* MOVING GLOW EFFECT */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(14,165,233,0.25), transparent 40%),
+    radial-gradient(circle at 70% 70%, rgba(139,92,246,0.25), transparent 40%);
+  filter:blur(120px);
+  animation: floatGlow 12s ease-in-out infinite alternate;
+  z-index:-1;
+}
+
+@keyframes floatGlow{
+  from{
+    transform:translateY(-20px);
+  }
+  to{
+    transform:translateY(20px);
+  }
+}
+
+/* ===== GLASS AI CARDS ===== */
+.glass{
+  background:rgba(255,255,255,0.06);
+  backdrop-filter:blur(25px);
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+/* ===== AI GRADIENT TEXT ===== */
+.gradient-text{
+  background:linear-gradient(90deg,#0ea5e9,#8b5cf6,#ec4899);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* ===== BUTTON GLOW ===== */
+.ai-btn{
+  background:linear-gradient(90deg,#0ea5e9,#8b5cf6);
+  border-radius:12px;
+  padding:12px 20px;
+  transition:all .3s ease;
+}
+
+.ai-btn:hover{
+  box-shadow:0 0 25px rgba(139,92,246,0.5);
+  transform:translateY(-2px);
+}
+/* ===== TEXT CONTRAST BOOST ===== */
+
+h1,h2,h3,h4,h5,h6{
+  color:#ffffff;
+  text-shadow:0 0 8px rgba(0,0,0,0.4);
+}
+
+p,span{
+  color:#e2e8f0;
+}
+
+/* SIDEBAR TEXT */
+nav a{
+  color:#e5e7eb;
+  font-weight:500;
+}
+
+nav a:hover{
+  color:white;
+}
+
+/* IMPROVE CARD READABILITY */
+.glass{
+  background:rgba(2,6,23,0.55);
+  backdrop-filter:blur(25px);
+}
